@@ -13,3 +13,17 @@ ul {
 p:hover {
   color: blue;
 }
+
+@keyframes myAnimation {
+  from {
+    background-color: red;
+  }
+  to {
+    background-color: yellow;
+  }
+}
+
+p {
+  animation-name: myAnimation;
+  animation-duration: 5s;
+}
