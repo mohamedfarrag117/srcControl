@@ -9,3 +9,7 @@ ul {
   justify-content: end;
   gap: 20px;
 }
+
+p:hover {
+  color: blue;
+}
