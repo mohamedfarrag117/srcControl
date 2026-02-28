@@ -1,0 +1,11 @@
+nav {
+  background-color: aqua;
+  width: 100%;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 20px;
+}
